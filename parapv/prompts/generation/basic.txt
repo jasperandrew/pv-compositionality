@@ -1,3 +1,0 @@
-Paraphrase the following sentence. Return only the paraphrase.
-
-{source_sentence}
